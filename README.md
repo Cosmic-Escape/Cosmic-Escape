@@ -1,4 +1,4 @@
-# Cosmic Escape 🌌
+# Cosmic Escape 
 
 Welcome to **Cosmic Escape**, a living constellation of projects, experiments, and innovations.  
 This repository is more than code — it is a reflection of a journey, a portfolio, and a laboratory of ideas, where curiosity is the spark and mastery is the destination.  
